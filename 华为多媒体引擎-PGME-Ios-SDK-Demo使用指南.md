@@ -13,10 +13,10 @@
 <img width="189" alt="image" src="https://github.com/AppGalleryConnect/pgme-demos/assets/20596310/426f652c-eb81-49f4-bd8f-e0f0dced15ce">
 
 接着把SDK引入进来  
-<img width="416" alt="image" src="https://github.com/AppGalleryConnect/pgme-demos/assets/20596310/eea3fe7b-e820-48e9-8135-2b590997eba2">
+<img width="415" alt="image" src="https://github.com/AppGalleryConnect/pgme-demos/assets/20596310/3baea52c-ebbd-4163-a89c-0187227ec710">
 
 最后在copy files中将Frameworks添加进来  
-<img width="416" alt="image" src="https://github.com/AppGalleryConnect/pgme-demos/assets/20596310/93fd873b-f5e5-47d8-b7bf-0998d5d07c06">
+<img width="415" alt="image" src="https://github.com/AppGalleryConnect/pgme-demos/assets/20596310/d2c010ce-9a83-4448-9361-0f486cf92bf3">
 
 # 配置多媒体引擎参数
 如下图所示，需要将agcAppId、agcClientId、agcClientSecret、agcApiKey等参数添加到引号中，上述4个参数均可以从[AppGallery Connect]([https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/](https://github.com/AppGalleryConnect/pgme-demos/wiki/_new#/))中进行获取  
