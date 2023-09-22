@@ -5,7 +5,7 @@
 <img width="143" alt="image" src="https://github.com/AppGalleryConnect/pgme-demos/assets/20596310/ecac28a7-fae1-4a13-a891-546ce6c2feea">  
 在src下新建一个文件夹sdk，将多媒体引擎sdk放到该文件夹下  
 <img width="184" alt="image" src="https://github.com/AppGalleryConnect/pgme-demos/assets/20596310/80a750e4-d953-47ed-868f-fe1accc43733">  
-在根目录下执行命令npm install  
+在根目录下执行命令`npm install`、`npm install @hw-apms/hianalytics-js`
 # 配置多媒体引擎参数
 如下图所示，需要将AppId、ClientId、ClientSecret、gameSecret等参数添加到引号中，上述4个参数均可以从AppGallery Connect中进行获取  
 <img width="416" alt="image" src="https://github.com/AppGalleryConnect/pgme-demos/assets/20596310/a1613438-079b-4835-b208-ea8c6940ed1c">  
