@@ -7,7 +7,7 @@
 在assets下新建一个文件夹GMME，将多媒体引擎sdk放到该文件夹下  
 <img width="196" alt="image" src="https://github.com/AppGalleryConnect/pgme-demos/assets/20596310/23b211a4-b7e1-4fdb-913b-89491ffcc880">
 
-在根目录下执行命令npm install regenerator-runtime
+在根目录下执行命令`npm install regenerator-runtime`、`npm install jsrsasign`
 # 配置多媒体引擎参数
 如下图所示，需要将AppId、ClientId、ClientSecret、gameSecret等参数添加到引号中，上述4个参数均可以从AppGallery Connect中进行获取  
 <img width="416" alt="image" src="https://github.com/AppGalleryConnect/pgme-demos/assets/20596310/b69004f1-d798-4617-a183-f5d00777bcd0">
