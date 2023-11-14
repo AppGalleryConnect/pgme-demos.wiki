@@ -1,5 +1,5 @@
 # 下载多媒体引擎demo
-将对媒体引擎demo下载到本地并解压
+将多媒体引擎demo下载到本地并解压
 # 使用IDEA打开项目
 打开项目  
 <img width="201" alt="image" src="https://github.com/AppGalleryConnect/pgme-demos/assets/20596310/069ea19f-235b-439a-a7a6-ae4144908d14">
