@@ -39,15 +39,13 @@ gameSecret可以从如下获取
 构建微信小游戏项目  
 <img width="416" alt="image" src="https://github.com/AppGalleryConnect/pgme-demos/assets/20596310/9ee72e40-d05e-4533-9a0c-a47bb854e4af">
 
-<img width="237" alt="image" src="https://github.com/AppGalleryConnect/pgme-demos/assets/20596310/69e16868-a0a0-4a5a-8e1d-e1901313fe7b">
-
+<img width="237" alt="image" src="https://github.com/AppGalleryConnect/pgme-demos/assets/20596310/b75580dc-7729-4dc9-8c29-737ce42aa30c">
 
 登录微信开发者工具，并添加微信小游戏  
 <img width="202" alt="image" src="https://github.com/AppGalleryConnect/pgme-demos/assets/20596310/ab09806d-ce7f-42c3-9ce1-200c7d67c8b7">
 
 选择构建出来的微信小游戏，点击确定打开项目  
-<img width="416" alt="image" src="https://github.com/AppGalleryConnect/pgme-demos/assets/20596310/f2526659-a161-4b3c-b73a-42a8a2a3e1e1">
-
+<img width="416" alt="image" src="https://github.com/AppGalleryConnect/pgme-demos/assets/20596310/307d857c-fe01-410a-89fe-47baf3bd4047">
 
 打开项目，需要勾选不校验证书  
 <img width="416" alt="image" src="https://github.com/AppGalleryConnect/pgme-demos/assets/20596310/e72cbbf4-55ba-489b-a852-8bc3aab41b1f">
